@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pulse_ink_teal">#FF0B1514</color>
+    <color name="pulse_sage_mist">#FFEDF4F0</color>
+    <color name="pulse_coral">#FFFF6B57</color>
+    <color name="pulse_amber">#FFFFB347</color>
+    <color name="pulse_aqua">#FF2BA7C9</color>
+    <color name="pulse_violet">#FF7B6CF0</color>
+</resources>

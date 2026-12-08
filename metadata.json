@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "A modern health tracker for daily steps, hydration, sleep, and wellness insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
